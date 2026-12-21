@@ -20,7 +20,7 @@
 
 ## 👨‍💻 Sobre mim
 
-Olá! Sou **Guilherme Ferreira**, estudante de **Análise e Desenvolvimento de Sistemas na FATEC Araçatuba**, atualmente no 4º semestre.
+Olá! Sou **Guilherme Ferreira**, estudante de **Análise e Desenvolvimento de Sistemas na FATEC Araçatuba**, atualmente no 5º semestre.
 
 Tenho foco em **desenvolvimento back-end** e interesse em construir aplicações, trabalhar com banco de dados e aprender boas práticas de desenvolvimento.
 
