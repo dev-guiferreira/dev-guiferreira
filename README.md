@@ -26,11 +26,10 @@ Tenho foco em **desenvolvimento back-end** e interesse em construir aplicações
 
 Atualmente, estou aprofundando meus conhecimentos em **Java, Python e MySQL**. Também desenvolvo projetos acadêmicos e pessoais utilizando outras tecnologias.
 
-- 🎓 Análise e Desenvolvimento de Sistemas — FATEC Araçatuba
-- 💻 Foco atual: desenvolvimento back-end
-- 📚 Estudando: Java, Python, PHP e MySQL
-- 🔐 Linux & Cibersegurança
-- 🚀 Objetivo: evoluir por meio de projetos práticos e desafios reais
+- Análise e Desenvolvimento de Sistemas — FATEC Araçatuba
+- Foco atual: desenvolvimento back-end
+- Estudando: Java, Spring Boot, Python, PHP e SQL
+- Linux & Cibersegurança
 
 ---
 
@@ -39,7 +38,7 @@ Atualmente, estou aprofundando meus conhecimentos em **Java, Python e MySQL**. T
 **Linguagens e desenvolvimento**
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=java,python,cs,php,html,css,js" alt="Linguagens e tecnologias"/>
+  <img src="https://skillicons.dev/icons?i=java, spring boot,python,cs,php,html,css,js" alt="Linguagens e tecnologias"/>
 </div>
 
 **Banco de dados, ferramentas e ambiente**
@@ -103,7 +102,7 @@ Atualmente, estou aprofundando meus conhecimentos em **Java, Python e MySQL**. T
 <div align="center">
   <img
     src="https://raw.githubusercontent.com/dev-guiferreira/dev-guiferreira/output/github-contribution-grid-snake.svg"
-    width="100%" color="black"
+    width="100%" color="white"
     alt="Cobrinha animada do calendário de contribuições do GitHub"
   />
 </div>
