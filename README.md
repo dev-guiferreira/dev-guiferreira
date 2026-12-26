@@ -12,7 +12,7 @@
     <img src="https://img.shields.io/badge/Portf%C3%B3lio-Acessar-0E7490?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfólio"/>  
   </a>  
 </div>  
----
+
 
 👨‍💻 Sobre mim
 
@@ -28,20 +28,20 @@ Atualmente, estou aprofundando meus conhecimentos em Java, Python e MySQL. Tamb�
 - Linux & Cibersegurança
 
 
----
 
 🧰 Tecnologias e ferramentas
 
-Linguagens e desenvolvimento
+**Linguagens e desenvolvimento**
 
-<div align="left">  
-  <img src="https://skillicons.dev/icons?i=java,spring boot,python,cs,php,html,css,js" alt="Linguagens e tecnologias"/>  
-</div>  Banco de dados, ferramentas e ambiente
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=java,spring,python,cs,php,html,css,js" alt="Linguagens e tecnologias"/>
+</div>
 
-<div align="left">  
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,linux,vscode,visualstudio" alt="Ferramentas"/>  
-</div>  
----
+**Banco de dados, ferramentas e ambiente**
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,linux,vscode,visualstudio" alt="Banco de dados e ferramentas"/>
+</div>
 
 📊 Estatísticas do GitHub
 
