@@ -29,8 +29,12 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas na FATEC Araçatuba**,
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=java,spring,php,python,mysql&theme=dark" alt="Java, Spring Boot, PHP, Python e MySQL" />
-  <br />
+  <br /><br />
+  <img src="https://skillicons.dev/icons?i=cs,git,github,linux,vscode&theme=dark" alt="C sharp, Git, GitHub, Linux e Visual Studio Code" />
+  <br /><br />
   <sub><b>JAVA&nbsp; / &nbsp;SPRING BOOT&nbsp; / &nbsp;PHP&nbsp; / &nbsp;PYTHON&nbsp; / &nbsp;SQL</b></sub>
+  <br />
+  <sub>TOOLS&nbsp; · &nbsp;GIT&nbsp; · &nbsp;GITHUB&nbsp; · &nbsp;LINUX&nbsp; · &nbsp;VISUAL STUDIO CODE</sub>
 </div>
 
 ## Projetos selecionados
