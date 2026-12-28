@@ -1,6 +1,6 @@
 <!-- PROFILE BANNER -->
 <div align="center">
-  <img src="./banner.svg" width="100%" alt="Guilherme Ferreira — Back-end Developer" />
+  <img src=".banner.svg" width="100%" alt="Guilherme Ferreira — Back-end Developer" />
 </div>
 
 <div align="center">
