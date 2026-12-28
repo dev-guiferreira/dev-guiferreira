@@ -25,16 +25,18 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas na FATEC Araçatuba**,
 - Experiência prática e acadêmica com **PHP, Python, SQL e MySQL**.
 - Também estudo **Linux e fundamentos de cibersegurança**.
 
-## Stack
+## Stack & Technologies
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,php,python,mysql&theme=dark" alt="Java, Spring Boot, PHP, Python e MySQL" />
-  <br /><br />
-  <img src="https://skillicons.dev/icons?i=cs,git,github,linux,vscode&theme=dark" alt="C sharp, Git, GitHub, Linux e Visual Studio Code" />
-  <br /><br />
-  <sub><b>JAVA&nbsp; / &nbsp;SPRING BOOT&nbsp; / &nbsp;PHP&nbsp; / &nbsp;PYTHON&nbsp; / &nbsp;SQL</b></sub>
+  <h3>◈ Development</h3>
+    <img src="https://skillicons.dev/icons?i=java,spring,php,python,mysql&theme=dark" alt="Java, Spring Boot, PHP, Python e MySQL" />
   <br />
-  <sub>TOOLS&nbsp; · &nbsp;GIT&nbsp; · &nbsp;GITHUB&nbsp; · &nbsp;LINUX&nbsp; · &nbsp;VISUAL STUDIO CODE</sub>
+    <p><code>JAVA</code> · <code>SPRING BOOT</code> · <code>PHP</code> · <code>PYTHON</code> · <code>SQL</code></p>
+  <br />
+  <h3>◈ Tools & Environment</h3>
+    <img src="https://skillicons.dev/icons?i=cs,git,github,linux,vscode&theme=dark" alt="C#, Git, GitHub, Linux e VS Code" />
+  <br />
+    <p><code>C#</code> · <code>GIT</code> · <code>GITHUB</code> · <code>LINUX</code> · <code>VS CODE</code></p>
 </div>
 
 ## Projetos selecionados
