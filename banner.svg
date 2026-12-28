@@ -2,15 +2,15 @@
 <title id="title">Guilherme Ferreira — Back-end Developer</title>
 <desc id="desc">A detailed cinematic 3D developer workspace with animated typewriter name and floating interface panels.</desc>
 <defs>
-  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070B14"/><stop offset=".55" stop-color="#0B1728"/><stop offset="1" stop-color="#101F35"/></linearGradient>
-  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7DD3FC"/><stop offset=".48" stop-color="#38BDF8"/><stop offset="1" stop-color="#2563EB"/></linearGradient>
-  <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A78BFA"/><stop offset="1" stop-color="#4F46E5"/></linearGradient>
-  <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#172A43" stop-opacity=".96"/><stop offset="1" stop-color="#0B1424" stop-opacity=".96"/></linearGradient>
-  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#334B69"/><stop offset=".5" stop-color="#162B45"/><stop offset="1" stop-color="#0B1728"/></linearGradient>
-  <radialGradient id="aura"><stop stop-color="#1679C9" stop-opacity=".34"/><stop offset="1" stop-color="#1679C9" stop-opacity="0"/></radialGradient>
+  <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080808"/><stop offset=".55" stop-color="#111111"/><stop offset="1" stop-color="#1A1A1A"/></linearGradient>
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E5E5E5"/><stop offset=".48" stop-color="#BDBDBD"/><stop offset="1" stop-color="#777777"/></linearGradient>
+  <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#CFCFCF"/><stop offset="1" stop-color="#777777"/></linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#252525" stop-opacity=".96"/><stop offset="1" stop-color="#101010" stop-opacity=".96"/></linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#555555"/><stop offset=".5" stop-color="#292929"/><stop offset="1" stop-color="#111111"/></linearGradient>
+  <radialGradient id="aura"><stop stop-color="#A0A0A0" stop-opacity=".34"/><stop offset="1" stop-color="#A0A0A0" stop-opacity="0"/></radialGradient>
   <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="12"/></filter>
   <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#8CCBFF" stroke-opacity=".055"/></pattern>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#FFFFFF" stroke-opacity=".055"/></pattern>
   <clipPath id="typed"><rect x="0" y="0" width="0" height="76"><animate attributeName="width" values="0;555;555;0;0" keyTimes="0;.42;.68;.96;1" dur="8s" repeatCount="indefinite"/></rect></clipPath>
 </defs>
 
@@ -19,47 +19,47 @@
 <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
 <ellipse cx="925" cy="178" rx="310" ry="235" fill="url(#aura)"/>
 <ellipse cx="930" cy="306" rx="270" ry="24" fill="#02060D" opacity=".8" filter="url(#shadow)"/>
-<path d="M0 292C180 250 290 337 470 300S790 254 960 292s170 19 240 0" fill="none" stroke="#38BDF8" stroke-opacity=".12"/>
+<path d="M0 292C180 250 290 337 470 300S790 254 960 292s170 19 240 0" fill="none" stroke="#BDBDBD" stroke-opacity=".12"/>
 
 <!-- Fine circuit traces -->
-<g fill="none" stroke="#38BDF8" stroke-opacity=".22" stroke-width="1.2">
+<g fill="none" stroke="#BDBDBD" stroke-opacity=".22" stroke-width="1.2">
  <path d="M0 70h110l24 24h72"/><path d="M0 86h80l28 28h42"/>
  <path d="M1200 54h-98l-26 26h-54"/><path d="M1200 72h-66l-32 32h-42"/>
  <path d="M32 238h84l22-22h58"/><path d="M1168 248h-80l-26-26h-48"/>
 </g>
-<g fill="#67E8F9" opacity=".8"><circle cx="206" cy="94" r="2.5"/><circle cx="150" cy="114" r="2"/><circle cx="1022" cy="80" r="2.5"/><circle cx="1042" cy="222" r="2"/></g>
+<g fill="#FFFFFF" opacity=".8"><circle cx="206" cy="94" r="2.5"/><circle cx="150" cy="114" r="2"/><circle cx="1022" cy="80" r="2.5"/><circle cx="1042" cy="222" r="2"/></g>
 
 <!-- Left typography -->
 <g transform="translate(78 70)">
-  <rect x="0" y="0" width="9" height="9" rx="2" fill="#38BDF8"/>
-  <text x="22" y="9" fill="#7DD3FC" font-family="monospace" font-size="13" letter-spacing="4">DEVELOPER PORTFOLIO  /  2026</text>
-  <text x="0" y="86" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="55" font-weight="700" clip-path="url(#typed)">Guilherme Ferreira</text>
-  <rect x="0" y="31" width="0" height="63" fill="#F8FAFC" opacity="0">
+  <rect x="0" y="0" width="9" height="9" rx="2" fill="#BDBDBD"/>
+  <text x="22" y="9" fill="#E5E5E5" font-family="monospace" font-size="13" letter-spacing="4">DEVELOPER PORTFOLIO  /  2026</text>
+  <text x="0" y="86" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="55" font-weight="700" clip-path="url(#typed)">Guilherme Ferreira</text>
+  <rect x="0" y="31" width="0" height="63" fill="#FFFFFF" opacity="0">
     <animate attributeName="width" values="0;555;555;0;0" keyTimes="0;.42;.68;.96;1" dur="8s" repeatCount="indefinite"/>
   </rect>
-  <text x="0" y="86" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="55" font-weight="700" opacity="0">Guilherme Ferreira</text>
-  <rect x="0" y="31" width="3" height="62" rx="1.5" fill="#67E8F9" filter="url(#softGlow)">
+  <text x="0" y="86" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="55" font-weight="700" opacity="0">Guilherme Ferreira</text>
+  <rect x="0" y="31" width="3" height="62" rx="1.5" fill="#FFFFFF" filter="url(#softGlow)">
     <animate attributeName="x" values="0;555;555;0;0" keyTimes="0;.42;.68;.96;1" dur="8s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;.42;.5;.96;1" dur="8s" repeatCount="indefinite"/>
   </rect>
-  <text x="2" y="130" fill="#C4D4E8" font-family="Arial, Helvetica, sans-serif" font-size="22">Back-end Developer in progress</text>
+  <text x="2" y="130" fill="#D8D8D8" font-family="Arial, Helvetica, sans-serif" font-size="22">Back-end Developer in progress</text>
   <rect x="0" y="154" width="58" height="3" rx="1.5" fill="url(#blue)"/>
-  <text x="0" y="190" fill="#9FB4CC" font-family="monospace" font-size="15" letter-spacing="1.1">JAVA  |  SPRING BOOT  |  PHP  |  PYTHON  |  SQL</text>
-  <text x="0" y="226" fill="#607B9B" font-family="monospace" font-size="11" letter-spacing="2.2">CODE • CREATE • REPEAT</text>
+  <text x="0" y="190" fill="#A8A8A8" font-family="monospace" font-size="15" letter-spacing="1.1">JAVA  |  SPRING BOOT  |  PHP  |  PYTHON  |  SQL</text>
+  <text x="0" y="226" fill="#777777" font-family="monospace" font-size="11" letter-spacing="2.2">CODE • CREATE • REPEAT</text>
 </g>
 
 <!-- Floating code editor glass panel -->
 <g transform="translate(690 64) rotate(-5 115 80)">
  <rect x="8" y="12" width="230" height="158" rx="13" fill="#020711" opacity=".65" filter="url(#shadow)"/>
- <rect x="0" y="0" width="230" height="158" rx="13" fill="url(#panel)" stroke="#5CBDEB" stroke-opacity=".42"/>
- <path d="M0 35h230" stroke="#6B8AAE" stroke-opacity=".25"/>
+ <rect x="0" y="0" width="230" height="158" rx="13" fill="url(#panel)" stroke="#AAAAAA" stroke-opacity=".42"/>
+ <path d="M0 35h230" stroke="#666666" stroke-opacity=".25"/>
  <circle cx="17" cy="18" r="4" fill="#F87171"/><circle cx="31" cy="18" r="4" fill="#FBBF24"/><circle cx="45" cy="18" r="4" fill="#34D399"/>
- <text x="18" y="57" fill="#7DD3FC" font-family="monospace" font-size="11">public class Developer {</text>
- <text x="30" y="78" fill="#C4B5FD" font-family="monospace" font-size="10">String name =</text>
- <text x="112" y="78" fill="#86EFAC" font-family="monospace" font-size="10">"Guilherme";</text>
- <text x="30" y="99" fill="#C4B5FD" font-family="monospace" font-size="10">while (learning) {</text>
- <text x="42" y="120" fill="#7DD3FC" font-family="monospace" font-size="10">buildSomething();</text>
- <text x="30" y="140" fill="#C4B5FD" font-family="monospace" font-size="10">}</text>
+ <text x="18" y="57" fill="#E5E5E5" font-family="monospace" font-size="11">public class Developer {</text>
+ <text x="30" y="78" fill="#BDBDBD" font-family="monospace" font-size="10">String name =</text>
+ <text x="112" y="78" fill="#E0E0E0" font-family="monospace" font-size="10">"Guilherme";</text>
+ <text x="30" y="99" fill="#BDBDBD" font-family="monospace" font-size="10">while (learning) {</text>
+ <text x="42" y="120" fill="#E5E5E5" font-family="monospace" font-size="10">buildSomething();</text>
+ <text x="30" y="140" fill="#BDBDBD" font-family="monospace" font-size="10">}</text>
 </g>
 
 <!-- 3D floating server stack -->
@@ -67,22 +67,22 @@
  <g opacity=".3" filter="url(#shadow)"><ellipse cx="90" cy="188" rx="110" ry="17" fill="#000"/></g>
  <g>
   <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="5s" repeatCount="indefinite"/>
-  <path d="M28 36 104 0l77 38-77 40Z" fill="#24466A" stroke="#7DD3FC" stroke-opacity=".8"/>
-  <path d="m28 36 76 42v35L28 72Z" fill="#102A45" stroke="#38BDF8" stroke-opacity=".6"/>
-  <path d="m104 78 77-40v34l-77 41Z" fill="#153B60" stroke="#38BDF8" stroke-opacity=".7"/>
-  <path d="m28 92 76-40 77 39-77 41Z" fill="#315A80" stroke="#93C5FD" stroke-opacity=".65"/>
-  <path d="m28 92 76 40v34l-76-40Z" fill="#10243D" stroke="#38BDF8" stroke-opacity=".65"/>
-  <path d="m104 132 77-41v34l-77 41Z" fill="#16456C" stroke="#67E8F9" stroke-opacity=".7"/>
-  <path d="m28 148 76-40 77 39-77 41Z" fill="#284B70" stroke="#93C5FD" stroke-opacity=".7"/>
-  <path d="m28 148 76 40v28l-76-40Z" fill="#0E2037" stroke="#38BDF8" stroke-opacity=".6"/>
-  <path d="m104 188 77-41v29l-77 40Z" fill="#12385A" stroke="#38BDF8" stroke-opacity=".7"/>
-  <g fill="#67E8F9" filter="url(#softGlow)"><circle cx="146" cy="59" r="3"/><circle cx="146" cy="110" r="3"/><circle cx="146" cy="161" r="3"/></g>
-  <g stroke="#7DD3FC" stroke-width="2" opacity=".65"><path d="M55 54 89 72"/><path d="M55 110 89 128"/><path d="M55 166 89 184"/></g>
+  <path d="M28 36 104 0l77 38-77 40Z" fill="#444444" stroke="#E5E5E5" stroke-opacity=".8"/>
+  <path d="m28 36 76 42v35L28 72Z" fill="#202020" stroke="#BDBDBD" stroke-opacity=".6"/>
+  <path d="m104 78 77-40v34l-77 41Z" fill="#303030" stroke="#BDBDBD" stroke-opacity=".7"/>
+  <path d="m28 92 76-40 77 39-77 41Z" fill="#555555" stroke="#D0D0D0" stroke-opacity=".65"/>
+  <path d="m28 92 76 40v34l-76-40Z" fill="#202020" stroke="#BDBDBD" stroke-opacity=".65"/>
+  <path d="m104 132 77-41v34l-77 41Z" fill="#333333" stroke="#FFFFFF" stroke-opacity=".7"/>
+  <path d="m28 148 76-40 77 39-77 41Z" fill="#444444" stroke="#D0D0D0" stroke-opacity=".7"/>
+  <path d="m28 148 76 40v28l-76-40Z" fill="#191919" stroke="#BDBDBD" stroke-opacity=".6"/>
+  <path d="m104 188 77-41v29l-77 40Z" fill="#292929" stroke="#BDBDBD" stroke-opacity=".7"/>
+  <g fill="#FFFFFF" filter="url(#softGlow)"><circle cx="146" cy="59" r="3"/><circle cx="146" cy="110" r="3"/><circle cx="146" cy="161" r="3"/></g>
+  <g stroke="#E5E5E5" stroke-width="2" opacity=".65"><path d="M55 54 89 72"/><path d="M55 110 89 128"/><path d="M55 166 89 184"/></g>
  </g>
 </g>
 
 <!-- Orbiting particles -->
-<g fill="#A5F3FC">
+<g fill="#EEEEEE">
  <circle cx="890" cy="48" r="2"><animate attributeName="cy" values="48;38;48" dur="3s" repeatCount="indefinite"/></circle>
  <circle cx="1150" cy="190" r="2.5"><animate attributeName="cy" values="190;178;190" dur="4s" repeatCount="indefinite"/></circle>
  <circle cx="830" cy="270" r="2"><animate attributeName="cy" values="270;260;270" dur="3.5s" repeatCount="indefinite"/></circle>
