@@ -45,10 +45,11 @@
   <rect x="0" y="-12" width="7" height="7" rx="1.5" fill="#eee"/>
   <text x="19" y="-4" fill="#aaa" font-family="monospace" font-size="12" letter-spacing="4">HELLO, WORLD  /  DEVELOPER PROFILE</text>
 
-  <text x="0" y="82" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" clip-path="url(#nameClip)">Guilherme Ferreira</text>
-  <rect x="0" y="29" width="3" height="63" rx="1.5" fill="#fff" filter="url(#glowText)">
-    <animate attributeName="x" values="0;570;570;0;0" keyTimes="0;.38;.68;.94;1" dur="9s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;.38;.48;.94;1" dur="9s" repeatCount="indefinite"/>
+  <text x="0" y="82" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700">Guilherme Ferreira
+    <animate attributeName="opacity" values=".88;1;.88" dur="4s" repeatCount="indefinite"/>
+  </text>
+  <rect x="532" y="37" width="3" height="56" rx="1.5" fill="#fff" filter="url(#glowText)">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
   </rect>
 
   <text x="2" y="126" fill="#d0d0d0" font-family="Arial, Helvetica, sans-serif" font-size="21">Back-end Developer in progress</text>
