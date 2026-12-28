@@ -1,71 +1,63 @@
-<!-- BANNER -->
+<!-- PROFILE BANNER -->
 <div align="center">
   <img src="./banner.svg" width="100%" alt="Guilherme Ferreira — Back-end Developer" />
 </div>
 
 <div align="center">
-  <a href="https://github.com/dev-guiferreira">
-    <img src="https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/guiferreira007/">
-    <img src="https://img.shields.io/badge/LinkedIn-333333?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://portfolio-guiferreira.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-555555?style=flat-square&logo=firefox&logoColor=white" />
-  </a>
+  <a href="https://github.com/dev-guiferreira"><img src="https://img.shields.io/badge/GitHub-171717?style=flat-square&logo=github&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/guiferreira007/"><img src="https://img.shields.io/badge/LinkedIn-303030?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://portfolio-guiferreira.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-555555?style=flat-square&logo=firefox&logoColor=white" /></a>
 </div>
 
 <br />
 
 <div align="center">
-  <samp>DESENVOLVIMENTO BACK-END · APRENDIZADO CONTÍNUO · TECNOLOGIA</samp>
+  <samp>BACK-END DEVELOPMENT&nbsp; · &nbsp;CONTINUOUS LEARNING&nbsp; · &nbsp;BUILDING WITH PURPOSE</samp>
 </div>
 
 ---
 
-## Sobre
+## Sobre mim
 
-Estudante de **Análise e Desenvolvimento de Sistemas na FATEC Araçatuba**, direcionando meus estudos para o desenvolvimento back-end. Tenho interesse em construir aplicações, estruturar APIs e trabalhar com bancos de dados relacionais.
+Sou estudante de **Análise e Desenvolvimento de Sistemas na FATEC Araçatuba**, com foco em desenvolvimento back-end. Gosto de transformar ideias em aplicações funcionais, explorar tecnologias e aprimorar minhas habilidades por meio de projetos práticos.
 
-- Atualmente aprofundando conhecimentos em **Java e Spring Boot**.
-- Experiência acadêmica e prática com **Python, PHP, MySQL e SQL**.
-- Estudos complementares em **Linux e fundamentos de cibersegurança**.
+- Atualmente aprofundando meus conhecimentos em **Java e Spring Boot**.
+- Experiência prática e acadêmica com **PHP, Python, SQL e MySQL**.
+- Também estudo **Linux e fundamentos de cibersegurança**.
 
 ## Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,php,python,mysql,cs,git,github,linux,vscode&theme=dark" alt="Tecnologias" />
-</div>
-
-<div align="center">
-  <sub>JAVA&nbsp; / &nbsp;SPRING BOOT&nbsp; / &nbsp;PHP&nbsp; / &nbsp;PYTHON&nbsp; / &nbsp;SQL</sub>
+  <img src="https://skillicons.dev/icons?i=java,spring,php,python,mysql&theme=dark" alt="Java, Spring Boot, PHP, Python e MySQL" />
+  <br />
+  <sub><b>JAVA&nbsp; / &nbsp;SPRING BOOT&nbsp; / &nbsp;PHP&nbsp; / &nbsp;PYTHON&nbsp; / &nbsp;SQL</b></sub>
 </div>
 
 ## Projetos selecionados
 
 <table>
   <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/dev-guiferreira/Ideathon-EcoAlerta">EcoAlerta</a></h3>
-      <p>Plataforma para registrar e acompanhar ocorrências relacionadas à arborização urbana, com geolocalização, fotografias e painel administrativo.</p>
-      <sub>PHP · MySQL · JavaScript · Leaflet · OpenStreetMap</sub>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/dev-guiferreira/TaskFlow">TaskFlow</a></h3>
+      <p>Aplicação de gerenciamento de tarefas, desenvolvida para praticar estruturação de sistemas web e organização de funcionalidades.</p>
+      <sub>PHP · MySQL</sub>
     </td>
-    <td width="50%">
-      <h3><a href="https://github.com/dev-guiferreira/Sistema-Gamers">Sistema Gamers</a></h3>
-      <p>Sistema desktop para gerenciamento de jogadores, equipes e campeonatos, com operações de cadastro e relacionamento entre dados.</p>
-      <sub>Java · MySQL · Swing</sub>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/dev-guiferreira/Blinks">BLinks</a></h3>
+      <p>Projeto desenvolvido com foco em aplicações web e prática de desenvolvimento back-end.</p>
+      <sub>PHP</sub>
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/dev-guiferreira/DebugCoffe-CRM">Debug Coffe CRM</a></h3>
-      <p>Projeto web voltado à organização de informações e rotinas de relacionamento com clientes.</p>
-      <sub>Desenvolvimento Web · CRM</sub>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/dev-guiferreira/Sistema-Gamers">Sistema Gamers</a></h3>
+      <p>Sistema desktop para gerenciamento de jogadores, equipes e campeonatos, com telas de cadastro e relacionamento entre registros.</p>
+      <sub>Java · MySQL · Swing</sub>
     </td>
-    <td width="50%">
-      <h3>Foco em projetos reais</h3>
-      <p>Estou priorizando projetos que demonstrem lógica de programação, organização de dados e resolução de problemas práticos.</p>
-      <sub>BACK-END · BANCO DE DADOS · DESENVOLVIMENTO WEB</sub>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/dev-guiferreira/Ideathon-EcoAlerta">EcoAlerta</a></h3>
+      <p>Plataforma para registrar e acompanhar ocorrências relacionadas à arborização urbana, com geolocalização, fotografias e painel administrativo.</p>
+      <sub>PHP · MySQL · JavaScript · Leaflet · OpenStreetMap</sub>
     </td>
   </tr>
 </table>
@@ -73,12 +65,12 @@ Estudante de **Análise e Desenvolvimento de Sistemas na FATEC Araçatuba**, dir
 ## GitHub activity
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=dev-guiferreira&show_icons=true&hide_title=true&hide_border=true&bg_color=00000000&text_color=999999&icon_color=FFFFFF&title_color=FFFFFF&ring_color=AAAAAA" alt="Estatísticas do GitHub" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-guiferreira&layout=compact&hide_border=true&bg_color=00000000&text_color=999999&title_color=FFFFFF" alt="Linguagens mais utilizadas" />
+  <img height="155" src="https://github-readme-stats.vercel.app/api?username=dev-guiferreira&show_icons=true&hide_title=true&hide_border=true&bg_color=00000000&text_color=999999&icon_color=FFFFFF&title_color=FFFFFF&ring_color=AAAAAA" alt="GitHub statistics" />
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-guiferreira&layout=compact&hide_border=true&bg_color=00000000&text_color=999999&title_color=FFFFFF" alt="Most used languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=dev-guiferreira&theme=transparent&hide_border=true&ring=AAAAAA&fire=FFFFFF&currStreakLabel=BBBBBB&sideLabels=888888&dates=777777&currStreakNum=FFFFFF&sideNums=DDDDDD" height="145" alt="Sequência de contribuições" />
+  <img src="https://streak-stats.demolab.com?user=dev-guiferreira&theme=transparent&hide_border=true&ring=AAAAAA&fire=FFFFFF&currStreakLabel=BBBBBB&sideLabels=888888&dates=777777&currStreakNum=FFFFFF&sideNums=DDDDDD" height="140" alt="Contribution streak" />
 </div>
 
 ## Contribuições
@@ -94,7 +86,5 @@ Estudante de **Análise e Desenvolvimento de Sistemas na FATEC Araçatuba**, dir
 ---
 
 <div align="center">
-  <sub>“Consistência transforma aprendizado em evolução.”</sub>
-  <br />
   <sub>© Guilherme Ferreira</sub>
 </div>
