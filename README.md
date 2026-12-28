@@ -63,9 +63,9 @@ Estudante de **Análise e Desenvolvimento de Sistemas na FATEC Araçatuba**, dir
       <sub>Desenvolvimento Web · CRM</sub>
     </td>
     <td width="50%">
-      <h3><a href="https://github.com/dev-guiferreira/TaskFlow">TaskFlow</a></h3>
-      <p>Aplicação de gerenciamento de tarefas desenvolvida como prática de desenvolvimento web e integração com banco de dados.</p>
-      <sub>PHP · MySQL · HTML · CSS</sub>
+      <h3>Foco em projetos reais</h3>
+      <p>Estou priorizando projetos que demonstrem lógica de programação, organização de dados e resolução de problemas práticos.</p>
+      <sub>BACK-END · BANCO DE DADOS · DESENVOLVIMENTO WEB</sub>
     </td>
   </tr>
 </table>
