@@ -141,9 +141,9 @@ Aqui estão alguns projetos acadêmicos e pessoais nos quais aplico conceitos de
 ---
 
 <div align="center">
-  <samp>Obrigado por visitar meu perfil! Estou sempre aberto a aprender, colaborar e desenvolver boas soluções. 🚀</samp>
+  <samp>Obrigado por visitar meu perfil! Estou sempre aberto a aprender, colaborar e desenvolver boas soluções. </samp>
   <br /><br />
   <a href="https://www.linkedin.com/in/guiferreira007/">Vamos nos conectar pelo LinkedIn</a>
   <br /><br />
-  <sub>Guilherme Ferreira · Desenvolvedor em constante evolução</sub>
+  <sub> &copy Guilherme Ferreira · Desenvolvedor em constante evolução</sub>
 </div>
