@@ -68,7 +68,7 @@ Aqui estão alguns projetos acadêmicos e pessoais nos quais aplico conceitos de
         <p><a href="https://github.com/dev-guiferreira/Ideathon-EcoAlerta">Ver repositório →</a></p>
       </td>
       <td width="50%" valign="top">
-        <h3>🎮 <a href="https://github.com/dev-guiferreira/Sistema-Gamers">Sistema Gamers</a></h3>
+        <h3> <a href="https://github.com/dev-guiferreira/Sistema-Gamers">Sistema Gamers</a></h3>
         <p>Sistema desktop para gerenciamento de jogadores, equipes e campeonatos. Trabalha com interface gráfica, operações de cadastro e relacionamentos entre registros armazenados em banco de dados.</p>
         <p><sub><strong>Java · MySQL · Swing</strong></sub></p>
         <p><a href="https://github.com/dev-guiferreira/Sistema-Gamers">Ver repositório →</a></p>
