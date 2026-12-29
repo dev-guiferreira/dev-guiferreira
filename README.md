@@ -37,13 +37,12 @@ Atualmente, estou aprofundando meus conhecimentos em **Java e Spring Boot**, esp
 
 <img src="https://skillicons.dev/icons?i=java,spring,php,python,cs,html,css,js&theme=dark" alt="Java, Spring Boot, PHP, Python, C sharp, HTML, CSS e JavaScript" />
 
-<br />
+<br /><br />
 
 **Banco de Dados**
 
 <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" />
 <br />
-<code>SQL</code>
 
 <br /><br />
 
