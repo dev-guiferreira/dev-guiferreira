@@ -145,5 +145,5 @@ Aqui estão alguns projetos acadêmicos e pessoais nos quais aplico conceitos de
   <br /><br />
   <a href="https://www.linkedin.com/in/guiferreira007/">Vamos nos conectar pelo LinkedIn</a>
   <br /><br />
-  <sub> &copy Guilherme Ferreira · Desenvolvedor em constante evolução</sub>
+  <sub> &copy Guilherme Ferreira · Back end Developer</sub>
 </div>
