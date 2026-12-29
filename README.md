@@ -1,7 +1,3 @@
-<!-- ===================================================== -->
-<!--                  PROFILE README                      -->
-<!-- ===================================================== -->
-
 <div align="center">
   <img src="./banner.svg" width="100%" alt="Guilherme Ferreira — Back-end Developer" />
 
@@ -46,6 +42,7 @@ Atualmente, estou aprofundando meus conhecimentos em **Java e Spring Boot**, esp
 **Banco de Dados**
 
 <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" />
+<br />
 <code>SQL</code>
 
 <br /><br />
