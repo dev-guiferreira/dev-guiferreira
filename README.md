@@ -18,17 +18,17 @@
 
 ---
 
-## Olá! Eu sou o Guilherme 👋
+## Olá! Eu sou o Guilherme
 
 Sou estudante de **Análise e Desenvolvimento de Sistemas na FATEC Araçatuba**, com foco em **desenvolvimento back-end**. Tenho interesse em construir aplicações, desenvolver soluções para problemas reais e compreender todo o fluxo entre lógica de negócio, APIs e bancos de dados.
 
 Atualmente, estou aprofundando meus conhecimentos em **Java e Spring Boot**, com atenção especial ao desenvolvimento de APIs REST, orientação a objetos e persistência de dados. Também desenvolvo projetos acadêmicos e pessoais utilizando outras tecnologias.
 
-- 🎯 **Objetivo:** oportunidade de estágio ou início de carreira em desenvolvimento de software, especialmente back-end.
-- ☕ **Foco de estudo:** Java, Spring Boot, APIs REST e boas práticas de desenvolvimento.
-- 💻 **Experiência prática e acadêmica:** Java, PHP, Python, SQL e MySQL.
-- 🧠 **Interesses:** lógica de programação, orientação a objetos, modelagem de dados e resolução de problemas.
-- 🐧 **Conhecimentos complementares:** Linux e fundamentos de cibersegurança.
+- **Objetivo:** oportunidade de estágio ou início de carreira em desenvolvimento de software, especialmente back-end.
+- **Foco de estudo:** Java, Spring Boot, APIs REST e boas práticas de desenvolvimento.
+- **Experiência prática e acadêmica:** Java, PHP, Python, SQL e MySQL.
+- **Interesses:** lógica de programação, orientação a objetos, modelagem de dados e resolução de problemas.
+- **Conhecimentos complementares:** Linux e fundamentos de cibersegurança.
 
 ## Tecnologias e ferramentas
 
@@ -62,7 +62,7 @@ Aqui estão alguns projetos acadêmicos e pessoais nos quais aplico conceitos de
   <table>
     <tr>
       <td width="50%" valign="top">
-        <h3>🌱 <a href="https://github.com/dev-guiferreira/Ideathon-EcoAlerta">EcoAlerta</a></h3>
+        <h3> <a href="https://github.com/dev-guiferreira/Ideathon-EcoAlerta">EcoAlerta</a></h3>
         <p>Plataforma web para registrar e acompanhar ocorrências relacionadas à arborização urbana. Permite informar problemas, anexar fotografias, identificar a localização no mapa e acompanhar solicitações por meio de um painel administrativo.</p>
         <p><sub><strong>PHP · MySQL · JavaScript · Leaflet · OpenStreetMap</strong></sub></p>
         <p><a href="https://github.com/dev-guiferreira/Ideathon-EcoAlerta">Ver repositório →</a></p>
@@ -76,13 +76,13 @@ Aqui estão alguns projetos acadêmicos e pessoais nos quais aplico conceitos de
     </tr>
     <tr>
       <td width="50%" valign="top">
-        <h3>🗂️ <a href="https://github.com/dev-guiferreira/TaskFlow">TaskFlow</a></h3>
+        <h3><a href="https://github.com/dev-guiferreira/TaskFlow">TaskFlow</a></h3>
         <p>Projeto web de gerenciamento de tarefas desenvolvido como prática de programação. Reúne conceitos de desenvolvimento back-end com PHP e integração com banco de dados MySQL.</p>
         <p><sub><strong>PHP · MySQL</strong></sub></p>
         <p><a href="https://github.com/dev-guiferreira/TaskFlow">Ver repositório →</a></p>
       </td>
       <td width="50%" valign="top">
-        <h3>🚀 Mais projetos</h3>
+        <h3> Mais projetos</h3>
         <p>Explore outros estudos, experimentos e projetos de desenvolvimento disponíveis no meu GitHub. Estou sempre praticando, refatorando código e evoluindo minhas soluções.</p>
         <p><sub><strong>Estudo · Prática · Evolução contínua</strong></sub></p>
         <p><a href="https://github.com/dev-guiferreira?tab=repositories">Explorar repositórios →</a></p>
