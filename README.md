@@ -71,11 +71,6 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas na FATEC Araçatuba**,
 ## GitHub activity
 
 <div align="center">
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=dev-guiferreira&show_icons=true&hide_title=true&hide_border=true&bg_color=00000000&text_color=999999&icon_color=FFFFFF&title_color=FFFFFF&ring_color=AAAAAA" alt="GitHub statistics" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dev-guiferreira&layout=compact&hide_border=true&bg_color=00000000&text_color=999999&title_color=FFFFFF" alt="Most used languages" />
-</div>
-
-<div align="center">
   <img src="https://streak-stats.demolab.com?user=dev-guiferreira&theme=transparent&hide_border=true&ring=AAAAAA&fire=FFFFFF&currStreakLabel=BBBBBB&sideLabels=888888&dates=777777&currStreakNum=FFFFFF&sideNums=DDDDDD" height="140" alt="Contribution streak" />
 </div>
 
