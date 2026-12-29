@@ -13,7 +13,7 @@
     </a>
   </p>
 
-  <samp>BACK-END DEVELOPMENT · JAVA · SPRING BOOT · CONTINUOUS LEARNING</samp>
+  <samp>BACK-END DEVELOPMENT · JAVA · SPRING BOOT · API REST</samp>
 </div>
 
 ---
